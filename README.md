@@ -22,7 +22,7 @@ You wake on the shore of Kaleru Cove with a loincloth and a sodden page. Oddly, 
 - Saving and loading
 
 The longer plan is a rags-to-riches story, from driftwood to fortune. Trade, villages and combat are not in this build.
-
+First thing I want to know is, Is it FUN?, seconldy it is woth continuing.... be honest just tell me.
 ## Download and install
 
 Windows 10 or 11, 64-bit. [Download v0.1-test](../../releases/download/v0.1-test/ScrollOfDoom-0.1-test-windows.zip) (185 MB) or pick a build from the [Releases page](../../releases), unzip it and run `ScrollOfDoom.exe`. See [INSTALL.md](INSTALL.md) for the full steps, the Windows security warning and where your saves go.
@@ -49,10 +49,7 @@ Windows 10 or 11, 64-bit. [Download v0.1-test](../../releases/download/v0.1-test
 
 | | |
 |---|---|
-| ![Title screen](screenshots/01-title.jpg) Title screen | ![The card game](screenshots/02-card-game.jpg) The card game |
-| ![Leaving the ship](screenshots/03-overboard.jpg) Leaving the ship | ![Kaleru Cove](screenshots/04-kaleru-cove.jpg) Kaleru Cove |
-| ![The shallows](screenshots/05-the-shallows.jpg) The shallows | ![The jungle stream](screenshots/06-jungle-stream.jpg) The jungle stream |
-| ![The second island](screenshots/07-second-island.jpg) The second island | |
+| ![Title screen](screenshots/01-title.jpg) Title screen | ![The card game](screenshots/02-card-game.jpg) The card game 
 
 ## Known issues
 
