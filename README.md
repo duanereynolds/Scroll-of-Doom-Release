@@ -25,7 +25,7 @@ The longer plan is a rags-to-riches story, from driftwood to fortune. Trade, vil
 
 ## Download and install
 
-Windows 10 or 11, 64-bit. Download the newest zip from the [Releases page](../../releases), unzip it and run `ScrollOfDoom.exe`. See [INSTALL.md](INSTALL.md) for the full steps, the Windows security warning and where your saves go. If the Releases page is empty, the first test build is not up yet.
+Windows 10 or 11, 64-bit. [Download v0.1-test](../../releases/download/v0.1-test/ScrollOfDoom-0.1-test-windows.zip) (185 MB) or pick a build from the [Releases page](../../releases), unzip it and run `ScrollOfDoom.exe`. See [INSTALL.md](INSTALL.md) for the full steps, the Windows security warning and where your saves go.
 
 ## Controls
 
