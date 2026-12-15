@@ -19,11 +19,14 @@ You wake on the shore of Kaleru Cove with a loincloth and a sodden page. Oddly, 
 - Kaleru Cove, with its beach, jungle and stream, and a second island across the water
 - Cookbook pages that teach you to make an axe, a raft and a machete
 - A goat, a parrot and a chest that stand between you and progress
-- More to find beyond the beach, with a few new puzzles and the next part of the story
-- Where this build ends: it stops partway through the story
+- A cave on the volcano slope: knock down its door, meet Granny's ghost, and solve The Long Pickle
+- Granny's story of the cookbook, told as a picture book
+- The paddle, as a reward for building the raft (rowing it is not in yet)
+- Where this build ends: you sail away from the island and a "To be continued..." card appears
 - Saving and loading
 
 The longer plan is a rags-to-riches story, from driftwood to fortune. Trade, villages and combat are not in this build.
+
 First thing I want to know is, Is it FUN?, seconldy it is woth continuing.... be honest just tell me.
 ## Download and install
 
@@ -56,7 +59,8 @@ Windows 10 or 11, 64-bit. [Download v0.3-test](../../releases/download/v0.3-test
 ## Known issues
 
 - Progress on the goat, parrot and chest puzzle is not saved. Loading a game starts it over.
-- Saving is not available in every area.
+- Saving is not available in every area, and not inside the cave.
+- The paddle is held in one hand and cannot be used to row yet.
 - The shipboard scenes on the deck have black bars at the sides on widescreen displays.
 - Some characters' hands and thumbs look wrong.
 - Keys cannot be rebound.
