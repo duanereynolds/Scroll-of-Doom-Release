@@ -19,13 +19,15 @@ You wake on the shore of Kaleru Cove with a loincloth and a sodden page. Oddly, 
 - Kaleru Cove, with its beach, jungle and stream, and a second island across the water
 - Cookbook pages that teach you to make an axe, a raft and a machete
 - A goat, a parrot and a chest that stand between you and progress
+- More to find beyond the beach, with a few new puzzles and the next part of the story
+- Where this build ends: it stops partway through the story
 - Saving and loading
 
 The longer plan is a rags-to-riches story, from driftwood to fortune. Trade, villages and combat are not in this build.
 First thing I want to know is, Is it FUN?, seconldy it is woth continuing.... be honest just tell me.
 ## Download and install
 
-Windows 10 or 11, 64-bit. [Download v0.3-test](../../releases/download/v0.3-test/ScrollOfDoom-0.3-test-windows.zip) (185 MB) or pick a build from the [Releases page](../../releases), unzip it and run `ScrollOfDoom.exe`. See [INSTALL.md](INSTALL.md) for the full steps, the Windows security warning and where your saves go.
+Windows 10 or 11, 64-bit. [Download v0.3-test](../../releases/download/v0.3-test/ScrollOfDoom-0.3-test-windows.zip) (224 MB) or pick a build from the [Releases page](../../releases), unzip it and run `ScrollOfDoom.exe`. See [INSTALL.md](INSTALL.md) for the full steps, the Windows security warning and where your saves go.
 
 ## Controls
 
@@ -39,9 +41,9 @@ Windows 10 or 11, 64-bit. [Download v0.3-test](../../releases/download/v0.3-test
 | E | Look. Aboard the raft, step off |
 | I | Backpack |
 | C | Cookbook |
-| J | Quest log |
+| J | Quest log (it changes later in the game) |
 | K | Save or load |
-| Esc | Close what is open, or open the menu. In the opening, skip it |
+| Esc | Close what is open, or open the menu. In the opening and the story scenes, skip them |
 | F1 | Show the keys |
 | F3 | Frame rate |
 
@@ -54,6 +56,7 @@ Windows 10 or 11, 64-bit. [Download v0.3-test](../../releases/download/v0.3-test
 ## Known issues
 
 - Progress on the goat, parrot and chest puzzle is not saved. Loading a game starts it over.
+- Saving is not available in every area.
 - The shipboard scenes on the deck have black bars at the sides on widescreen displays.
 - Some characters' hands and thumbs look wrong.
 - Keys cannot be rebound.
