@@ -30,7 +30,8 @@ You wake on the shore of Kaleru Cove with a loincloth and a sodden page. Oddly, 
 
 The longer plan is a rags-to-riches story, from driftwood to fortune. Trade, villages and combat are not in this build.
 
-First thing I want to know is, Is it FUN?, seconldy it is woth continuing.... be honest just tell me.
+The first thing I want to know: is it fun? The second: is it worth continuing? Be honest, just tell me.
+
 ## Download and install
 
 Windows 10 or 11, 64-bit. [Download v0.4-test](../../releases/download/v0.4-test/ScrollsOfDoom-0.4-test-windows.zip) (228 MB) or pick a build from the [Releases page](../../releases), unzip it and run `ScrollsOfDoom.exe`. See [INSTALL.md](INSTALL.md) for the full steps, the Windows security warning and where your saves go.
