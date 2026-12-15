@@ -1,4 +1,4 @@
-# Installing Scroll of Doom
+# Installing Scrolls of Doom
 
 ## What you need
 
@@ -12,9 +12,9 @@ So far the game has been tested only on Windows 11 with an AMD Radeon RX 9070 XT
 ## Install
 
 1. Open the [Releases page](../../releases) and pick the newest release.
-2. Under **Assets**, download `ScrollOfDoom-<version>-windows.zip`. You do not need the "Source code" files.
+2. Under **Assets**, download `ScrollsOfDoom-<version>-windows.zip`. You do not need the "Source code" files.
 3. Right-click the zip, choose **Extract All**, and pick a folder you can write to, such as one in Documents.
-4. Open that folder and double-click `ScrollOfDoom.exe`.
+4. Open that folder and double-click `ScrollsOfDoom.exe`.
 
 There is no installer, and nothing else to install.
 

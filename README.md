@@ -1,4 +1,4 @@
-# Scroll of Doom
+# Scrolls of Doom
 
 A third-person castaway comedy and puzzle adventure for Windows.
 
@@ -21,7 +21,10 @@ You wake on the shore of Kaleru Cove with a loincloth and a sodden page. Oddly, 
 - A goat, a parrot and a chest that stand between you and progress
 - A cave on the volcano slope: knock down its door, meet Granny's ghost, and solve The Long Pickle
 - Granny's story of the cookbook, told as a picture book
-- The paddle, as a reward for building the raft (rowing it is not in yet)
+- The paddle, as a reward for building the raft
+- A new seagull
+- Hands that hold items in an open palm, with new poses for the hero and the other characters
+- More driftwood and flint around the island
 - Where this build ends: you sail away from the island and a "To be continued..." card appears
 - Saving and loading
 
@@ -30,7 +33,7 @@ The longer plan is a rags-to-riches story, from driftwood to fortune. Trade, vil
 First thing I want to know is, Is it FUN?, seconldy it is woth continuing.... be honest just tell me.
 ## Download and install
 
-Windows 10 or 11, 64-bit. [Download v0.3-test](../../releases/download/v0.3-test/ScrollOfDoom-0.3-test-windows.zip) (224 MB) or pick a build from the [Releases page](../../releases), unzip it and run `ScrollOfDoom.exe`. See [INSTALL.md](INSTALL.md) for the full steps, the Windows security warning and where your saves go.
+Windows 10 or 11, 64-bit. [Download v0.4-test](../../releases/download/v0.4-test/ScrollsOfDoom-0.4-test-windows.zip) (228 MB) or pick a build from the [Releases page](../../releases), unzip it and run `ScrollsOfDoom.exe`. See [INSTALL.md](INSTALL.md) for the full steps, the Windows security warning and where your saves go.
 
 ## Controls
 
@@ -41,12 +44,10 @@ Windows 10 or 11, 64-bit. [Download v0.3-test](../../releases/download/v0.3-test
 | Space | Jump |
 | Mouse | Look around (click in the window first) |
 | 1 to 6 | Do what the bar at the bottom says |
-| E | Look. Aboard the raft, step off |
 | I | Backpack |
-| C | Cookbook |
-| J | Quest log (it changes later in the game) |
+| J | Cookbook (the quest journal) |
 | K | Save or load |
-| Esc | Close what is open, or open the menu. In the opening and the story scenes, skip them |
+| Esc | Close what is open, or open the menu. In the opening, skip it |
 | F1 | Show the keys |
 | F3 | Frame rate |
 
@@ -58,11 +59,12 @@ Windows 10 or 11, 64-bit. [Download v0.3-test](../../releases/download/v0.3-test
 
 ## Known issues
 
-- Progress on the goat, parrot and chest puzzle is not saved. Loading a game starts it over.
+- Progress on the goat, parrot and chest puzzles is not saved. Loading a game starts them over.
 - Saving is not available in every area, and not inside the cave.
-- The paddle is held in one hand and cannot be used to row yet.
+- One of Granny's ghost lines has no voice yet.
+- The Cookbook quest cannot be completed yet.
 - The shipboard scenes on the deck have black bars at the sides on widescreen displays.
-- Some characters' hands and thumbs look wrong.
+- Small hand and hat glitches: a stray sliver near one wrist, and hair showing through a hat's crown.
 - Keys cannot be rebound.
 
 ## Reporting problems

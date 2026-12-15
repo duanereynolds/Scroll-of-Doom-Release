@@ -1,6 +1,6 @@
-# About Scroll of Doom
+# About Scrolls of Doom
 
-Scroll of Doom is a single-player, story-driven puzzle adventure with a comic streak, in the spirit of the classic point-and-click pirate games, played in third person.
+Scrolls of Doom is a single-player, story-driven puzzle adventure with a comic streak, in the spirit of the classic point-and-click pirate games, played in third person.
 
 You are a castaway who owns a loincloth and one page of a very unreliable family cookbook. There are no hunger or thirst meters. The trouble comes from puzzles, animals with opinions, and your own past at the card table.
 
