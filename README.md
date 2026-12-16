@@ -21,7 +21,7 @@ You wake on the shore of Kaleru Cove with a loincloth and a sodden page. Oddly, 
 - A goat, a parrot and a chest that stand between you and progress
 - A cave on the volcano slope: knock down its door, meet Granny's ghost, and solve The Long Pickle
 - Granny's story of the cookbook, told as a picture book
-- The paddle, as a reward for building the raft
+- The paddle, as a reward for building the raft, and rowing with it
 - A new seagull
 - Hands that hold items in an open palm, with new poses for the hero and the other characters
 - More driftwood and flint around the island
@@ -34,7 +34,7 @@ The first thing I want to know: is it fun? The second: is it worth continuing? B
 
 ## Download and install
 
-Windows 10 or 11, 64-bit. [Download v0.4-test](../../releases/download/v0.4-test/ScrollsOfDoom-0.4-test-windows.zip) (228 MB) or pick a build from the [Releases page](../../releases), unzip it and run `ScrollsOfDoom.exe`. See [INSTALL.md](INSTALL.md) for the full steps, the Windows security warning and where your saves go.
+Windows 10 or 11, 64-bit. [Download v0.5-test](../../releases/download/v0.5-test/ScrollsOfDoom-0.5-test-windows.zip) (229 MB) or get it from the [Releases page](../../releases), unzip it and run `ScrollsOfDoom.exe`. See [INSTALL.md](INSTALL.md) for the full steps, the Windows security warning and where your saves go.
 
 ## Controls
 
@@ -60,12 +60,10 @@ Windows 10 or 11, 64-bit. [Download v0.4-test](../../releases/download/v0.4-test
 
 ## Known issues
 
-- Progress on the goat, parrot and chest puzzles is not saved. Loading a game starts them over.
+- A puzzle saved half way through, such as a half-fed goat, starts over.
 - Saving is not available in every area, and not inside the cave.
-- One of Granny's ghost lines has no voice yet.
-- The Cookbook quest cannot be completed yet.
+- The Cookbook quest is completed only at the end of the full game, so this build does not finish it.
 - The shipboard scenes on the deck have black bars at the sides on widescreen displays.
-- Small hand and hat glitches: a stray sliver near one wrist, and hair showing through a hat's crown.
 - Keys cannot be rebound.
 
 ## Reporting problems
