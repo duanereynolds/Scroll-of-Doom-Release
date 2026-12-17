@@ -58,6 +58,13 @@ Windows 10 or 11, 64-bit. [Download v0.5-test](../../releases/download/v0.5-test
 |---|---|
 | ![Title screen](screenshots/01-title.jpg) Title screen | ![The card game](screenshots/02-card-game.jpg) The card game 
 
+## Gameplay footage
+
+Captured from the game in development. Select a link to watch it in your browser.
+
+- [Chapter 1 gameplay](videos/chapter-1-gameplay.mp4) (22 MB)
+- [Chapter 2 work in progress](videos/chapter-2-wip.mp4) (26 MB). Chapter 2 is not in the test build, and what you see will change.
+
 ## Known issues
 
 - A puzzle saved half way through, such as a half-fed goat, starts over.
