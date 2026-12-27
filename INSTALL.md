@@ -4,7 +4,7 @@
 
 - Windows 10 or 11, 64-bit
 - A graphics card and driver that support Direct3D 12 or Vulkan
-- About 300 MB of free disk space, plus room for the download
+- About 500 MB of free disk space, plus room for the download
 - A keyboard and mouse
 
 So far the game has been tested only on Windows 11 with an AMD Radeon RX 9070 XT. Minimum requirements are not known yet, so reports from other hardware are very welcome.

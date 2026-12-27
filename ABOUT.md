@@ -8,7 +8,7 @@ The world is an invented island chain with a Polynesian-inspired look.
 
 ## Status
 
-In testing. The current builds cover the opening and the first two islands. What is planned later may change.
+In testing. The current builds cover the first chapter and part of the second. What is planned later may change.
 
 ## Who makes it
 

@@ -4,7 +4,7 @@ A third-person castaway comedy and puzzle adventure for Windows.
 
 > **This is a testing release.** The game is unfinished. Expect rough edges, bugs, missing sounds and changes between builds. Saves from one build may not work in the next. Please [report what you find](#reporting-problems).
 
-![Kaleru Cove](screenshots/04-kaleru-cove.jpg)
+![The shore of Pelavai](screenshots/08-pelavai-beach.jpg)
 
 ## The story
 
@@ -14,72 +14,71 @@ You wake on the shore of Kaleru Cove with a loincloth and a sodden page. Oddly, 
 
 ## In this test build
 
-**Chapter 1** has had a polish pass and a new puzzle, and now leads on into chapter 2, which is a work in progress.
+- **Chapter 1:** the opening, Kaleru Cove and its neighbouring island. Explore, gather, craft and puzzle your way off.
+- **Chapter 2:** the harbour town of **Pelavai**, now with places to go inside, townsfolk to talk to and quests to take on. Still a work in progress.
+- Partly voiced, with music and sound.
+- A backpack, a cookbook that doubles as your journal, clothes to wear, and saving and loading.
+- Many inventive ways to meet your end, each with its own Death Card.
 
-Chapter 1:
-- The opening: the card game, going overboard and washing ashore. You now wake up lying on the sand and get up when you press a direction key
-- Choosing your character's name
-- Kaleru Cove, with its beach, jungle and stream, and a second island across the water
-- **New puzzle:** the hero's hat, stuck up a palm. A bamboo stalk, some twine and a bit of lateral thinking
-- Cookbook pages that teach you to make an axe, a raft and a machete
-- A goat, a parrot and a chest that stand between you and progress
-- A cave on the volcano slope: knock down its door, meet Granny's ghost, and solve The Long Pickle
-- Granny's story of the cookbook, told as a picture book
-- The hero is now voiced, with new sounds for the paddle, the bamboo and the storm
-- A new look for the menus, the action bar and the journal (Recipe Pages and Death Cards), with hand slots showing what you hold
-- Saving and loading
+Some buildings and objects are still plain placeholder blocks.
 
-Chapter 2 (work in progress):
-- After Granny's story, sail out to open sea. A storm tears the raft and your paddle away, and you wash up near the town of **Pelavai**
-- Pelavai is a large town with a pier, a harbour, a kava bar, a carving yard, a shrine of the Sardine Cult and a cast of villagers
-- Most of it is a first pass. Several buildings are rough models, the villagers have little or nothing to say yet, you cannot go inside the buildings, and there are no quests to finish. Expect to walk around and look
-- You can drown off the pier, which is how you meet the first Death Card of the town
-
-The longer plan is a rags-to-riches story, from driftwood to fortune. Trade, combat and the rest of chapter 2 are not in this build.
+The longer plan is a rags-to-riches story, from driftwood to fortune.
 
 The first thing I want to know: is it fun? The second: is it worth continuing? Be honest, just tell me.
 
+## Screenshots
+
+### Chapter 2: Pelavai
+
+| | |
+|---|---|
+| ![The Gummy Whale](screenshots/09-pelavai-whale.jpg) The Gummy Whale | ![Inside the kava bar](screenshots/10-pelavai-kava-bar.jpg) Inside the kava bar |
+| ![The harbour office](screenshots/11-pelavai-harbour-office.jpg) The harbour office | ![The cookhouse](screenshots/12-pelavai-cookhouse.jpg) The cookhouse |
+| ![The carving yard](screenshots/13-pelavai-carving.jpg) The carving yard | ![The shrine](screenshots/14-pelavai-shrine.jpg) The shrine |
+| ![The end of the pier](screenshots/15-pelavai-pier.jpg) The end of the pier | |
+
+### Chapter 1
+
+| | |
+|---|---|
+| ![Title screen](screenshots/01-title.jpg) Title screen | ![The card game](screenshots/02-card-game.jpg) The card game |
+| ![Overboard](screenshots/03-overboard.jpg) Overboard | ![Kaleru Cove](screenshots/04-kaleru-cove.jpg) Kaleru Cove |
+| ![The shallows](screenshots/05-the-shallows.jpg) The shallows | ![The jungle stream](screenshots/06-jungle-stream.jpg) The jungle stream |
+
 ## Download and install
 
-Windows 10 or 11, 64-bit. [Download v0.6-test](../../releases/download/v0.6-test/ScrollsOfDoom-0.6-test-windows.zip) (297 MB) or get it from the [Releases page](../../releases), unzip it and run `ScrollsOfDoom.exe`. See [INSTALL.md](INSTALL.md) for the full steps, the Windows security warning and where your saves go.
+Windows 10 or 11, 64-bit. [Download v0.7-test](../../releases/download/v0.7-test/ScrollsOfDoom-0.7-test-windows.zip) (379 MB) or get it from the [Releases page](../../releases), unzip it and run `ScrollsOfDoom.exe`. See [INSTALL.md](INSTALL.md) for the full steps, the Windows security warning and where your saves go.
 
 ## Controls
 
 | Key | Does |
 |---|---|
-| W A S D | Walk, or steer the raft |
+| W A S D | Walk, or steer a boat |
 | Shift | Run |
 | Space | Jump |
 | Mouse | Look around (click in the window first) |
 | 1 to 6 | Do what the bar at the bottom says |
 | I | Backpack |
-| J | Cookbook (the quest journal) |
+| C | Clothes |
+| J | Cookbook (your journal) |
 | K | Save or load |
-| Esc | Close what is open, or open the menu. In the opening, skip it (after your first play-through) |
-| F1 | Show the keys |
+| Esc | Close what is open, or open the menu |
+| F1 | Show the keys, and change them |
 | F3 | Frame rate |
-
-## Screenshots
-
-| | |
-|---|---|
-| ![Title screen](screenshots/01-title.jpg) Title screen | ![The card game](screenshots/02-card-game.jpg) The card game 
 
 ## Gameplay footage
 
 Captured from the game in development. Select a link to watch it in your browser.
 
 - [Chapter 1 gameplay](videos/chapter-1-gameplay.mp4) (22 MB)
-- [Chapter 2 work in progress](videos/chapter-2-wip.mp4) (26 MB). Chapter 2 is not in the test build, and what you see will change.
+- [Chapter 2 early look](videos/chapter-2-wip.mp4) (21 MB). Chapter 2 is unfinished, and what you see will change.
 
 ## Known issues
 
-- Chapter 2 is unfinished: no interiors, no quests, little dialogue, and some placeholder models and sounds.
-- A puzzle saved half way through, such as a half-fed goat, starts over.
-- Saving is not available in every area, and not inside the cave.
-- The Cookbook quest is completed only at the end of the full game, so this build does not finish it.
-- The shipboard scenes on the deck have black bars at the sides on widescreen displays.
-- Keys cannot be rebound.
+- Chapter 2 is unfinished, with placeholder buildings and some unvoiced lines.
+- Saving is not available in every area.
+- A puzzle saved half way through may start over.
+- Some held items do not sit quite right in the hand.
 
 ## Reporting problems
 
