@@ -16,7 +16,7 @@ You wake on the shore of Kaleru Cove with a loincloth and a sodden page. Oddly, 
 
 - **Chapter 1:** the opening, Kaleru Cove and its neighbouring island. Explore, gather, craft and puzzle your way off.
 - **Chapter 2:** the harbour town of **Pelavai**, now with places to go inside, townsfolk to talk to and quests to take on. Still a work in progress.
-- Partly voiced, with music and sound.
+- Many voiced lines, with music and sound, and an Audio screen in the Esc menu for music, voices, subtitles and effects.
 - A backpack, a cookbook that doubles as your journal, clothes to wear, and saving and loading.
 - Many inventive ways to meet your end, each with its own Death Card.
 
@@ -25,6 +25,14 @@ Some buildings and objects are still plain placeholder blocks.
 The longer plan is a rags-to-riches story, from driftwood to fortune.
 
 The first thing I want to know: is it fun? The second: is it worth continuing? Be honest, just tell me.
+
+## New in v0.8-test
+
+- The hero now has a voice for far more of his lines.
+- An Audio screen in the Esc menu.
+- A proper harbour office and villagers' huts in Pelavai, in place of plain blocks.
+- Indoors, people and important items are bigger and easier to see.
+- An easier goat, a clearer Aunty Losa and other fixes. The full list is in the [release notes](../../releases/tag/v0.8-test).
 
 ## Screenshots
 
@@ -35,7 +43,7 @@ The first thing I want to know: is it fun? The second: is it worth continuing? B
 | ![The Gummy Whale](screenshots/09-pelavai-whale.jpg) The Gummy Whale | ![Inside the kava bar](screenshots/10-pelavai-kava-bar.jpg) Inside the kava bar |
 | ![The harbour office](screenshots/11-pelavai-harbour-office.jpg) The harbour office | ![The cookhouse](screenshots/12-pelavai-cookhouse.jpg) The cookhouse |
 | ![The carving yard](screenshots/13-pelavai-carving.jpg) The carving yard | ![The shrine](screenshots/14-pelavai-shrine.jpg) The shrine |
-| ![The end of the pier](screenshots/15-pelavai-pier.jpg) The end of the pier | |
+| ![The end of the pier](screenshots/15-pelavai-pier.jpg) The end of the pier | ![Villagers' huts](screenshots/16-pelavai-huts.jpg) Villagers' huts |
 
 ### Chapter 1
 
@@ -47,7 +55,7 @@ The first thing I want to know: is it fun? The second: is it worth continuing? B
 
 ## Download and install
 
-Windows 10 or 11, 64-bit. [Download v0.7-test](../../releases/download/v0.7-test/ScrollsOfDoom-0.7-test-windows.zip) (379 MB) or get it from the [Releases page](../../releases), unzip it and run `ScrollsOfDoom.exe`. See [INSTALL.md](INSTALL.md) for the full steps, the Windows security warning and where your saves go.
+Windows 10 or 11, 64-bit. [Download v0.8-test](../../releases/download/v0.8-test/ScrollsOfDoom-0.8-test-windows.zip) (422 MB) or get it from the [Releases page](../../releases), unzip it and run `ScrollsOfDoom.exe`. See [INSTALL.md](INSTALL.md) for the full steps, the Windows security warning and where your saves go.
 
 ## Controls
 
