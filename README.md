@@ -40,6 +40,8 @@ The full list is in the [release notes](../../releases/tag/v0.9-test). Saves mad
 
 The same camera in v0.6-test and in this build.
 
+![The title screen, v0.6-test on the left and now on the right](screenshots/pair-title.jpg)
+
 ![The first island, v0.6-test on the left and now on the right](screenshots/pair-beach.jpg)
 
 ![The Pelavai square, v0.6-test on the left and now on the right](screenshots/pair-square.jpg)
